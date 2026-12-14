@@ -16,11 +16,11 @@ Then open `http://localhost:8000`. The service worker and install manifest requi
 
 1. For a same-Wi-Fi test, keep this computer running and open `http://192.168.0.107:8765/index.html` in iPhone Safari while the iPhone and computer share the Wi-Fi network.
 2. LAN HTTP is a preview. iOS does not treat it as a reliable offline/PWA install origin.
-3. For normal use, serve this folder over HTTPS using GitHub Pages, Cloudflare Pages, Netlify, or another static HTTPS host.
+3. For normal use, open the deployed HTTPS app: `https://klo423.github.io/repwise-training-app/`.
 4. Open the HTTPS URL in iPhone Safari, tap **Share**, then **Add to Home Screen**.
 5. Open Repwise once after installation and let it load completely. Verify the app opens offline, then use Settings → Export backup to keep a copy before changing domains or hosts.
 
-Repwise's Settings page reports whether it is open in standalone mode and provides a share-link control and backup export. `file://`, LAN HTTP, localhost, and HTTPS deployments use separate browser-storage origins.
+Repwise's Settings page reports whether it is open in standalone mode and provides a share-link control and backup export. `file://`, LAN HTTP, localhost, and HTTPS deployments use separate browser-storage origins. GitHub Pages source: `https://github.com/klo423/repwise-training-app`.
 
 ## Storage and privacy
 

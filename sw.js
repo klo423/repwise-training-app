@@ -1,4 +1,4 @@
-const CACHE='repwise-shell-v3';
+const CACHE='repwise-shell-v4';
 const SHELL=['./','./index.html','./manifest.webmanifest','./icons/repwise.svg','./icons/repwise-180.png','./icons/repwise-192.png','./icons/repwise-512.png','./ai/coach.css','./ai/training-analysis.js','./ai/recovery.js','./ai/progression.js','./ai/exercise-recommendations.js','./ai/workout-generator.js','./ai/context-builder.js','./ai/providers.js','./ai/coach.js'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
