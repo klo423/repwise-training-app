@@ -1,0 +1,17 @@
+{
+  "name": "Repwise Training Coach",
+  "short_name": "Repwise",
+  "description": "Private, offline-first strength training log and coach.",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "background_color": "#0d1015",
+  "theme_color": "#090c11",
+  "icons": [
+    { "src": "./icons/repwise.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "./icons/repwise-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icons/repwise-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
